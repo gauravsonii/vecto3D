@@ -10,7 +10,6 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { Info } from "lucide-react";
-import Link from "next/link";
 
 export function NotAScam() {
   return (
